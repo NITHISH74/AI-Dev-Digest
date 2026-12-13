@@ -1,0 +1,271 @@
+{
+  "description": "AI Dev Brief discovery sources. Broad discovery, strict inclusion: scorer (digest.py) decides. Feeds supply candidates only; a feed appearing here does not guarantee inclusion. Coverage is NOT the whole internet. Undated items are dropped. Community sources are discovery signals, labelled COMMUNITY PROJECT.",
+  "timezone": "Asia/Kolkata",
+  "schedule_local": "09:30",
+  "schedule_utc": "04:00",
+  "tiers": {
+    "primary": "Official lab/platform blogs, docs/changelogs, GitHub releases, arXiv. Preferred link target on ties.",
+    "discovery": "Technical publications/blogs useful for finding stories; scored strictly, deduped against primary coverage of the same announcement.",
+    "community": "Reddit/Hacker News/GitHub search. Discovery signal only; must pass a higher relevance bar and is labelled community-reported.",
+    "web": "Web search/news (Google News, Bing News, DuckDuckGo scrape). Discovery only."
+  },
+  "feeds": [
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml",
+      "type": "official",
+      "tier": "primary",
+      "weight": 5
+    },
+    {
+      "name": "Anthropic News",
+      "url": "https://www.anthropic.com/rss.xml",
+      "type": "official",
+      "tier": "primary",
+      "weight": 5,
+      "known_issue": "404 in this environment (Dec 2026); failures logged, not fatal"
+    },
+    {
+      "name": "Google AI Blog",
+      "url": "https://blog.google/technology/ai/rss/",
+      "type": "official",
+      "tier": "primary",
+      "weight": 5
+    },
+    {
+      "name": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/rss/",
+      "type": "official",
+      "tier": "primary",
+      "weight": 5,
+      "known_issue": "404 in this environment (Dec 2026); failures logged, not fatal"
+    },
+    {
+      "name": "Meta AI Blog",
+      "url": "https://ai.meta.com/blog/rss/",
+      "type": "official",
+      "tier": "primary",
+      "weight": 5
+    },
+    {
+      "name": "Meta Research",
+      "url": "https://research.facebook.com/feed/",
+      "type": "official",
+      "tier": "primary",
+      "weight": 4
+    },
+    {
+      "name": "Microsoft Research",
+      "url": "https://www.microsoft.com/en-us/research/feed/",
+      "type": "official",
+      "tier": "primary",
+      "weight": 4
+    },
+    {
+      "name": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/feed/",
+      "type": "official",
+      "tier": "primary",
+      "weight": 4
+    },
+    {
+      "name": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "type": "official",
+      "tier": "primary",
+      "weight": 4
+    },
+    {
+      "name": "Mistral News",
+      "url": "https://mistral.ai/rss.xml",
+      "type": "official",
+      "tier": "primary",
+      "weight": 5
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "type": "official",
+      "tier": "primary",
+      "weight": 4
+    },
+    {
+      "name": "LangChain Blog",
+      "url": "https://blog.langchain.com/rss/",
+      "type": "official",
+      "tier": "primary",
+      "weight": 4
+    },
+    {
+      "name": "Cursor Changelog",
+      "url": "https://cursor.com/changelog/rss.xml",
+      "type": "official",
+      "tier": "primary",
+      "weight": 4
+    },
+    {
+      "name": "arXiv cs.AI (API)",
+      "url": "https://export.arxiv.org/api/query?search_query=cat:cs.AI&start=0&sortBy=submittedDate&sortOrder=Descending&max_results=20",
+      "type": "research",
+      "tier": "primary",
+      "weight": 3
+    },
+    {
+      "name": "Simon Willison",
+      "url": "https://simonwillison.net/atom/everything/",
+      "type": "publication",
+      "tier": "discovery",
+      "weight": 3
+    },
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/feed/",
+      "type": "publication",
+      "tier": "discovery",
+      "weight": 2
+    },
+    {
+      "name": "Latent Space",
+      "url": "https://www.latent.space/feed",
+      "type": "publication",
+      "tier": "discovery",
+      "weight": 2
+    },
+    {
+      "name": "Import AI",
+      "url": "https://importai.substack.com/feed",
+      "type": "publication",
+      "tier": "discovery",
+      "weight": 1
+    },
+    {
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "type": "publication",
+      "tier": "discovery",
+      "weight": 1
+    },
+    {
+      "name": "The Verge AI",
+      "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "type": "publication",
+      "tier": "discovery",
+      "weight": 1
+    },
+    {
+      "name": "Reddit r/LocalLLaMA (new)",
+      "url": "https://old.reddit.com/r/LocalLLaMA/new/.rss",
+      "type": "community",
+      "tier": "community",
+      "weight": 1
+    },
+    {
+      "name": "Medium tag: artificial-intelligence",
+      "url": "https://medium.com/feed/tag/artificial-intelligence",
+      "type": "publication",
+      "tier": "discovery",
+      "weight": 1
+    },
+    {
+      "name": "Medium tag: llm",
+      "url": "https://medium.com/feed/tag/llm",
+      "type": "publication",
+      "tier": "discovery",
+      "weight": 1
+    },
+    {
+      "name": "Medium tag: generative-ai",
+      "url": "https://medium.com/feed/tag/generative-ai",
+      "type": "publication",
+      "tier": "discovery",
+      "weight": 1
+    },
+    {
+      "name": "Medium: Towards Data Science",
+      "url": "https://medium.com/feed/towards-data-science",
+      "type": "publication",
+      "tier": "discovery",
+      "weight": 1
+    },
+    {
+      "name": "Reddit r/MachineLearning (new)",
+      "url": "https://old.reddit.com/r/MachineLearning/new/.rss",
+      "type": "community",
+      "tier": "community",
+      "weight": 1
+    },
+    {
+      "name": "Reddit r/artificial (new)",
+      "url": "https://old.reddit.com/r/artificial/new/.rss",
+      "type": "community",
+      "tier": "community",
+      "weight": 1
+    },
+    {
+      "name": "Reddit r/LLMDevs (new)",
+      "url": "https://old.reddit.com/r/LLMDevs/new/.rss",
+      "type": "community",
+      "tier": "community",
+      "weight": 1
+    }
+  ],
+  "github_repos": [
+    "vllm-project/vllm",
+    "huggingface/transformers",
+    "langchain-ai/langchain",
+    "langchain-ai/langgraph",
+    "ollama/ollama",
+    "ggerganov/llama.cpp",
+    "run-llama/llama_index",
+    "microsoft/autogen",
+    "crewAIInc/crewAI",
+    "All-Hands-AI/OpenHands",
+    "aider-ai/aider",
+    "modelcontextprotocol/servers"
+  ],
+  "github_search": {
+    "note": "Discovery only: recently created repos with stars, keyword-filtered. Unauthenticated API (rate-limited, ~10 req/min search). A hit is a candidate, not evidence of quality; scorer requires release/dev-tool signals.",
+    "queries": [
+      "llm stars:>100 created:>={date}",
+      "ai agent stars:>100 created:>={date}",
+      "mcp stars:>50 created:>={date}"
+    ]
+  },
+  "community": [
+    {
+      "name": "Hacker News top stories (scorer-filtered)",
+      "type": "community",
+      "tier": "community",
+      "weight": 1
+    },
+    {
+      "name": "GitHub Search new repos (see github_search)",
+      "type": "community",
+      "tier": "community",
+      "weight": 1
+    }
+  ],
+  "inclusion": {
+    "bar": "Specific release/update/technical development in last 24h + concrete developer action (try/build/evaluate/monitor) + credible source URL. See digest.py score_item(). Fewer items beat padded items.",
+    "business_rule": "Business news admitted only if it directly changes developer access/API/pricing/availability/direction; then one short sentence under Business signal. Currently rendered absent unless such an item scores as business_signal."
+  },
+  "limitations": [
+    "Web search uses free public endpoints (Google News RSS, Bing News RSS, DuckDuckGo Lite scrape) - no search-API key, no cost. They can rate-limit (429) or bot-check (202/CAPTCHA); failures are logged coverage gaps, never silently treated as 'no news'.",
+    "Medium tag/publication RSS is used (verified 200). Medium content is discovery-tier and must pass the same scorer; Medium posts are rarely primary sources, so primary coverage of the same story wins dedupe.",
+    "Reddit old.reddit RSS intermittently returns an HTML bot interstitial instead of RSS (observed); parse_feed yields 0 items then and the gap is logged. Reddit remains a discovery signal only.",
+    "Anthropic/DeepMind RSS 404 in this environment; Google AI/Meta/Mistral/HF partially substitute as primary lab coverage.",
+    "GitHub APIs unauthenticated/rate-limited; adoption/star claims never inferred.",
+    "arXiv API occasionally times out/429s; cs.AI only by design.",
+    "No single system searches 'the entire internet'. Coverage = feeds in this file + GitHub + HN + Reddit + web-search endpoints above, all filtered to previous 24h with verified timestamps where the source provides them; undated items dropped."
+  ],
+  "web_search": {
+    "note": "Broad web discovery beyond fixed feeds: Google News RSS + Bing News RSS + DuckDuckGo Lite HTML scrape. Discovery-tier candidates ONLY - must pass the same inclusion scorer; deduped against primary coverage of the same story. Search snippets are never treated as facts; the linked page is the source. Google News links are redirect URLs when publisher URL unavailable.",
+    "queries": [
+      "llm model release API",
+      "AI coding agent SDK release",
+      "open source model weights",
+      "inference framework release"
+    ],
+    "max_per_query": 12
+  }
+}

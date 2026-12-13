@@ -1,0 +1,14 @@
+[Unit]
+Description=AI Dev Brief missed-run catch-up (startup/resume check)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/data/workspace/ai-digest
+ExecStart=/usr/bin/python3 /data/workspace/ai-digest/catchup.py
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=default.target
